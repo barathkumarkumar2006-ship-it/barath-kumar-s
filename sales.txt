@@ -1,3 +1,0 @@
-sales1=7000
-sales2=5000
-sales3=3000
